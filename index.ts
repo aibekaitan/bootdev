@@ -1,12 +1,13 @@
-import type { Project } from "./types.js";
+import { Project } from "./types.js";
 
 
 const generatedApiKey = generateKey();
-const url = "http://localhost:3000/projects/1";
+const url =
+  "http://localhost:3000/projects/1";
 const newProjectData: Project = {
   completed: false,
   id: "52fdfc07-2182-454f-963f-5f0f9a621d72",
-  title: "Product Roadmap 2026",
+  title: "Product Roadmap 2022",
   assignees: 1,
 };
 
